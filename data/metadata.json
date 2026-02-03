@@ -1,0 +1,49 @@
+{
+  "n_institutions": 5,
+  "students_per_institution": 1000,
+  "total_students": 5000,
+  "features": [
+    "student_id",
+    "institution_id",
+    "age",
+    "study_hours",
+    "previous_grade",
+    "attendance_rate",
+    "assignments_submitted",
+    "parental_education",
+    "final_grade",
+    "pass_fail_status"
+  ],
+  "institution_profiles": {
+    "0": {
+      "avg_grade": 75,
+      "attendance_bias": 0.85,
+      "study_hours_bias": 6,
+      "parental_ed_bias": "bachelor"
+    },
+    "1": {
+      "avg_grade": 82,
+      "attendance_bias": 0.92,
+      "study_hours_bias": 8,
+      "parental_ed_bias": "master"
+    },
+    "2": {
+      "avg_grade": 68,
+      "attendance_bias": 0.75,
+      "study_hours_bias": 4,
+      "parental_ed_bias": "high_school"
+    },
+    "3": {
+      "avg_grade": 79,
+      "attendance_bias": 0.88,
+      "study_hours_bias": 7,
+      "parental_ed_bias": "bachelor"
+    },
+    "4": {
+      "avg_grade": 85,
+      "attendance_bias": 0.95,
+      "study_hours_bias": 9,
+      "parental_ed_bias": "phd"
+    }
+  }
+}

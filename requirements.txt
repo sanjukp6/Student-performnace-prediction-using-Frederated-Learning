@@ -1,0 +1,35 @@
+# Core dependencies for the Federated Learning Student Performance Prediction Project
+
+# Data manipulation and analysis
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.1.0
+
+# Deep learning
+torch>=1.12.0
+torchvision>=0.13.0
+
+# Federated learning
+flwr>=1.4.0
+
+# Differential privacy
+opacus>=1.4.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Model serialization
+joblib>=1.1.0
+
+# Development and testing
+jupyter>=1.0.0
+notebook>=6.4.0
+ipykernel>=6.0.0
+
+# Optional: For better performance
+# tqdm>=4.64.0  # Progress bars
+# psutil>=5.9.0  # System monitoring
+
+# System dependencies (if needed)
+# python>=3.8

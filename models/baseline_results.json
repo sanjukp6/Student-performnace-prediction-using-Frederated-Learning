@@ -1,0 +1,16 @@
+{
+  "regression": {
+    "task_type": "regression",
+    "train_mae": 1.6775437500000026,
+    "test_mae": 4.524444999999996,
+    "train_r2": 0.9470187347233255,
+    "test_r2": 0.6100607682868918
+  },
+  "classification": {
+    "task_type": "classification",
+    "train_accuracy": 1.0,
+    "test_accuracy": 0.955,
+    "train_f1": 1.0,
+    "test_f1": 0.9767441860465116
+  }
+}

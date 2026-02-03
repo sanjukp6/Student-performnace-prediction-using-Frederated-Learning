@@ -1,0 +1,52 @@
+{
+  "institution_0": {
+    "regression": {
+      "mae": 2.246924000000001,
+      "r2": 0.8785995481143581
+    },
+    "classification": {
+      "accuracy": 0.991,
+      "f1": 0.9953246753246753
+    }
+  },
+  "institution_1": {
+    "regression": {
+      "mae": 4.653236999999998,
+      "r2": 0.5394614660220085
+    },
+    "classification": {
+      "accuracy": 0.999,
+      "f1": 0.9994997498749375
+    }
+  },
+  "institution_2": {
+    "regression": {
+      "mae": 5.013883000000003,
+      "r2": 0.5898363638902209
+    },
+    "classification": {
+      "accuracy": 0.778,
+      "f1": 0.8395953757225434
+    }
+  },
+  "institution_3": {
+    "regression": {
+      "mae": 4.301925000000001,
+      "r2": 0.6586917066248146
+    },
+    "classification": {
+      "accuracy": 0.988,
+      "f1": 0.9939455095862765
+    }
+  },
+  "institution_4": {
+    "regression": {
+      "mae": 4.753603999999996,
+      "r2": 0.4313019902882367
+    },
+    "classification": {
+      "accuracy": 0.999,
+      "f1": 0.9994997498749375
+    }
+  }
+}
